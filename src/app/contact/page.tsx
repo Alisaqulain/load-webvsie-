@@ -3,14 +3,23 @@ import PageHeader from "@/components/PageHeader";
 import { PHONES, whatsappHref, phoneHref } from "@/lib/data";
 import { Phone, MessageCircle, MapPin, Clock, Mail } from "lucide-react";
 import Link from "next/link";
-import { createPageMetadata } from "@/lib/seo";
+import { createPageMetadata, LOCATION_KEYWORDS } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Contact Us",
   description:
     "Contact NR Innovative Solutions for free loan consultation. Call or WhatsApp our advisors — pan India service.",
   path: "/contact",
-  keywords: ["contact loan advisor", "loan consultation India", "WhatsApp loan help"],
+  keywords: [
+    "contact loan advisor",
+    "loan consultation India",
+    "WhatsApp loan help",
+    "NR Innovative Solutions contact number",
+    "loan consultant phone number",
+    "loan agent near me",
+    "loan consultant Bangalore contact",
+    ...LOCATION_KEYWORDS,
+  ],
 });
 
 export default function ContactPage() {

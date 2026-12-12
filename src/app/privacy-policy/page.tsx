@@ -9,6 +9,7 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Learn how NR Innovative Solutions collects, uses, and protects your personal information when you use our loan consultancy services.",
   path: "/privacy-policy",
+  keywords: ["NR Innovative Solutions privacy policy", "loan data privacy"],
 });
 
 const LAST_UPDATED = "June 29, 2025";

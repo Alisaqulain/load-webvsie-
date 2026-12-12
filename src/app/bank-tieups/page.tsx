@@ -10,7 +10,16 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "NR Innovative Solutions partners with 159+ banks and NBFCs across India for competitive loan rates and higher approval rates.",
   path: "/bank-tieups",
-  keywords: ["bank tie-ups", "NBFC partners", "loan lenders India"],
+  keywords: [
+    "bank tie-ups",
+    "NBFC partners",
+    "loan lenders India",
+    "159+ bank and NBFC tie-ups",
+    "loan from SBI HDFC ICICI Axis",
+    "best bank for home loan",
+    "best NBFC for business loan",
+    "compare loan offers",
+  ],
 });
 
 const benefits = [

@@ -11,7 +11,17 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Detailed information on personal, business, home, LAP, vehicle, and gold loans — amounts, tenure, rates, and features.",
   path: "/loan-details",
-  keywords: ["loan details", "personal loan rates", "home loan tenure", "LAP loan India"],
+  keywords: [
+    "loan details",
+    "personal loan rates",
+    "personal loan interest rate",
+    "home loan interest rate",
+    "home loan tenure",
+    "LAP loan India",
+    "loan against property interest rate",
+    "vehicle loan interest rate",
+    "gold loan interest rate",
+  ],
 });
 
 export default function LoanDetailsPage() {

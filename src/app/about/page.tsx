@@ -11,8 +11,13 @@ export const metadata: Metadata = createPageMetadata({
   path: "/about",
   keywords: [
     "about NR Innovative Solutions",
+    "NR Innovative Solutions",
     "loan consultancy India",
     "trusted loan advisor",
+    "loan consultant Bangalore",
+    "DSA loan consultant",
+    "best loan consultancy in India",
+    "zero service charge loan consultant",
   ],
 });
 

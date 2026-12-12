@@ -10,7 +10,16 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Free EMI calculator, home loan affordability calculator, and debt consolidation estimator. Get instant results and expert loan advice across India.",
   path: "/calculators",
-  keywords: ["EMI calculator", "home loan calculator", "debt consolidation calculator India"],
+  keywords: [
+    "EMI calculator",
+    "loan EMI calculator",
+    "home loan EMI calculator",
+    "personal loan EMI calculator",
+    "business loan EMI calculator",
+    "home loan calculator",
+    "home loan affordability calculator",
+    "debt consolidation calculator India",
+  ],
 });
 
 const benefits = [

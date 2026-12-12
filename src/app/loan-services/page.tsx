@@ -5,14 +5,32 @@ import BusinessLoanSection from "@/components/BusinessLoanSection";
 import { SimpleLoanCard } from "@/components/LoanCard";
 import ContactCTA from "@/components/ContactCTA";
 import { LOAN_CATEGORIES, LOAN_TYPES } from "@/lib/data";
-import { createPageMetadata } from "@/lib/seo";
+import { createPageMetadata, SERVICE_CITIES } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Loan Services",
   description:
     "Explore all loan types — personal, business, housing, gold, vehicle, education, commercial, and industry-specific loans across India.",
   path: "/loan-services",
-  keywords: ["loan services India", "all types of loans", "business loan", "home loan"],
+  keywords: [
+    "loan services India",
+    "all types of loans",
+    "business loan",
+    "home loan",
+    "petrol pump loan",
+    "hospital expansion loan",
+    "nursing home loan",
+    "rice mill loan",
+    "cotton mill loan",
+    "cinema hall loan",
+    "jewellery shop loan",
+    "medical distributor loan",
+    "transport loan",
+    "bank guarantee loan",
+    "letter of credit",
+    "loan against securities",
+    ...SERVICE_CITIES.map((city) => `loan services in ${city}`),
+  ],
 });
 
 export default function LoanServicesPage() {

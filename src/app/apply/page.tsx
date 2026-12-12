@@ -11,7 +11,16 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Apply for any loan type online. Free consultation, quick response, and expert guidance from NR Innovative Solutions.",
   path: "/apply",
-  keywords: ["apply for loan online", "loan application India", "free loan consultation"],
+  keywords: [
+    "apply for loan online",
+    "loan application India",
+    "free loan consultation",
+    "apply personal loan online",
+    "apply business loan online",
+    "apply home loan online",
+    "instant loan approval",
+    "quick loan approval",
+  ],
 });
 
 function FormFallback() {

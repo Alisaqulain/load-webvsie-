@@ -11,7 +11,16 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Check loan eligibility criteria and required documents for salaried, self-employed, home loans, and commercial loans in India.",
   path: "/eligibility",
-  keywords: ["loan eligibility India", "loan documents required", "home loan eligibility"],
+  keywords: [
+    "loan eligibility India",
+    "loan documents required",
+    "home loan eligibility",
+    "personal loan eligibility",
+    "business loan eligibility",
+    "documents required for home loan",
+    "documents required for business loan",
+    "loan for self employed",
+  ],
 });
 
 export default function EligibilityPage() {

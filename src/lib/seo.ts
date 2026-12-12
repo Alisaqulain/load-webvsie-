@@ -7,17 +7,64 @@ export const SITE_URL =
 export const LOGO_PATH = "/logo.jpeg";
 export const DEFAULT_OG_IMAGE = LOGO_PATH;
 
+export const SERVICE_CITIES = [
+  "Bangalore",
+  "Mysore",
+  "Hubli",
+  "Belgaum",
+  "Mangalore",
+  "Davangere",
+  "Hyderabad",
+  "Chennai",
+  "Kochi",
+  "Mumbai",
+  "Pune",
+  "Delhi",
+  "Kolkata",
+  "Ahmedabad",
+] as const;
+
+export const LOCATION_KEYWORDS = SERVICE_CITIES.flatMap((city) => [
+  `loan consultant in ${city}`,
+  `home loan in ${city}`,
+  `business loan in ${city}`,
+]);
+
 export const DEFAULT_KEYWORDS = [
+  "NR Innovative Solutions",
+  "NR Innovative Solutions loan",
   "loan consultancy India",
+  "loan consultant near me",
+  "loan consultant Bangalore",
+  "loan agent Bangalore",
+  "loan advisor",
+  "free loan consultation",
   "personal loan India",
   "business loan",
   "home loan",
-  "NR Innovative Solutions",
+  "housing loan",
+  "mortgage loan",
+  "loan against property",
+  "LAP loan",
+  "old loan balance transfer top up",
+  "project funding loan",
+  "commercial loan",
+  "industrial loan",
+  "overdraft facility",
+  "gold loan",
+  "vehicle loan",
+  "education loan",
+  "petrol pump loan",
+  "hospital expansion loan",
+  "MSME loan",
   "bank tie-ups",
-  "loan advisor",
+  "159+ bank and NBFC tie-ups",
   "EMI calculator",
   "pan India loans",
-] as const;
+  "loan consultant Karnataka",
+  "loan consultant South India",
+  ...LOCATION_KEYWORDS,
+];
 
 export const SITE_ROUTES = [
   "/",
@@ -144,10 +191,11 @@ export function organizationJsonLd() {
     logo: `${SITE_URL}${LOGO_PATH}`,
     image: `${SITE_URL}${LOGO_PATH}`,
     telephone: PHONES.map((phone) => `+91-${phone}`),
-    areaServed: {
-      "@type": "Country",
-      name: "India",
-    },
+    areaServed: [
+      { "@type": "Country", name: "India" },
+      { "@type": "State", name: "Karnataka" },
+      ...SERVICE_CITIES.map((city) => ({ "@type": "City", name: city })),
+    ],
     serviceType: [
       "Personal Loan Consultancy",
       "Business Loan Consultancy",
