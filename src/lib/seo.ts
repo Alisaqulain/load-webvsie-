@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
 import { SITE_NAME, TAGLINE, PHONES } from "@/lib/data";
 
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.nrinnovativesolutions.com";
+// Primary production domain. Google shows this URL in search results.
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.nrinnovative.com"
+).replace(/\/+$/, "");
 
 export const LOGO_PATH = "/logo.jpeg";
 export const DEFAULT_OG_IMAGE = LOGO_PATH;
+// Square logo (512x512) — used by Google for the brand logo in search.
+export const SQUARE_LOGO_PATH = "/icon-512.png";
 
 export const SERVICE_CITIES = [
   "Bangalore",
@@ -96,6 +100,9 @@ export const rootMetadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   category: "Finance",
+  verification: {
+    google: "FfqoWfNgqKHK2x3MyKGB6CpgidFtE_8EM22DJnbYYqg",
+  },
   robots: {
     index: true,
     follow: true,
@@ -105,11 +112,6 @@ export const rootMetadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
-  },
-  icons: {
-    icon: [{ url: LOGO_PATH, type: "image/jpeg" }],
-    apple: [{ url: LOGO_PATH, type: "image/jpeg" }],
-    shortcut: LOGO_PATH,
   },
   openGraph: {
     type: "website",
@@ -188,7 +190,7 @@ export function organizationJsonLd() {
     name: SITE_NAME,
     description: rootDescription,
     url: SITE_URL,
-    logo: `${SITE_URL}${LOGO_PATH}`,
+    logo: `${SITE_URL}${SQUARE_LOGO_PATH}`,
     image: `${SITE_URL}${LOGO_PATH}`,
     telephone: PHONES.map((phone) => `+91-${phone}`),
     areaServed: [
@@ -222,7 +224,7 @@ export function websiteJsonLd() {
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,
-      logo: `${SITE_URL}${LOGO_PATH}`,
+      logo: `${SITE_URL}${SQUARE_LOGO_PATH}`,
     },
   };
 }
